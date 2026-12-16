@@ -1,0 +1,21 @@
+{
+  "name": "ayush-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "render": "node profile/render.mjs",
+    "fetch": "node profile/fetch.mjs",
+    "preview": "node profile/preview.mjs",
+    "test": "node --test profile/test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.5",
+    "fast-xml-parser": "5.5.6",
+    "sharp": "0.34.5",
+    "simple-icons": "15.20.0",
+    "subset-font": "2.4.0"
+  }
+}

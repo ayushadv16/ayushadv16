@@ -1,0 +1,263 @@
+{
+  "username": "ayushadv16",
+  "name": "AYUSH",
+  "fullName": "Ayush Patil",
+  "role": "Cloud & DevOps Engineer",
+  "location": "Mumbai, India",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": [
+      109,
+      19,
+      248,
+      248
+    ],
+    "background": 205,
+    "outline": [
+      [
+        40,
+        0
+      ],
+      [
+        40,
+        0
+      ],
+      [
+        15,
+        20
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        12,
+        24
+      ],
+      [
+        11,
+        26
+      ],
+      [
+        10,
+        27
+      ],
+      [
+        9,
+        28
+      ],
+      [
+        8,
+        29
+      ],
+      [
+        8,
+        30
+      ],
+      [
+        7,
+        31
+      ],
+      [
+        7,
+        32
+      ],
+      [
+        7,
+        32
+      ],
+      [
+        8,
+        33
+      ],
+      [
+        8,
+        32
+      ],
+      [
+        8,
+        32
+      ],
+      [
+        9,
+        31
+      ],
+      [
+        9,
+        30
+      ],
+      [
+        9,
+        30
+      ],
+      [
+        10,
+        29
+      ],
+      [
+        9,
+        30
+      ],
+      [
+        9,
+        30
+      ],
+      [
+        9,
+        30
+      ],
+      [
+        9,
+        30
+      ],
+      [
+        9,
+        30
+      ],
+      [
+        9,
+        30
+      ],
+      [
+        9,
+        29
+      ],
+      [
+        10,
+        29
+      ],
+      [
+        11,
+        28
+      ],
+      [
+        11,
+        28
+      ],
+      [
+        11,
+        28
+      ],
+      [
+        11,
+        27
+      ],
+      [
+        11,
+        27
+      ],
+      [
+        10,
+        27
+      ],
+      [
+        9,
+        28
+      ],
+      [
+        8,
+        29
+      ],
+      [
+        7,
+        30
+      ],
+      [
+        5,
+        33
+      ],
+      [
+        2,
+        36
+      ],
+      [
+        0,
+        39
+      ]
+    ]
+  },
+  "about": [
+    [
+      "Building Sentinel AIOps for EC2 monitoring",
+      "Dec 2026"
+    ],
+    [
+      "Learning workflow automation with UiPath",
+      "Dec 2026"
+    ],
+    [
+      "Built an LLM assistant for ticket triage",
+      "Nov 2026"
+    ],
+    [
+      "Started my M.Sc. in IT at VSIT, Mumbai",
+      "Jun 2025"
+    ]
+  ],
+  "stack": [
+    "AWS",
+    "Docker",
+    "Linux",
+    "GitLab",
+    "Git",
+    "Prometheus",
+    "Grafana",
+    "Python",
+    "FastAPI",
+    "Flask",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase"
+  ],
+  "projects": [
+    {
+      "name": "ticket-triage-assist",
+      "url": "https://github.com/ayushadv16/ticket-triage-assist",
+      "description": "Summarizes support threads and suggests a priority for each ticket.",
+      "language": "Python",
+      "tags": [
+        "LLM",
+        "Automation"
+      ]
+    },
+    {
+      "name": "NDS-Solution",
+      "url": "https://github.com/ayushadv16/NDS-Solution",
+      "description": "Explores how an air-gapped sovereign cloud can operate offline.",
+      "language": "JavaScript",
+      "tags": [
+        "Cloud",
+        "Zero Trust"
+      ]
+    },
+    {
+      "name": "TradeTactix",
+      "url": "https://github.com/ayushadv16/TradeTactix",
+      "description": "A trading dashboard built with React and backed by Supabase.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "brand-sentiment-analysis",
+      "url": "https://github.com/ayushadv16/brand-sentiment-analysis",
+      "description": "Visualizes how people feel about a brand in social media posts.",
+      "language": "Python",
+      "tags": [
+        "NLP",
+        "Streamlit"
+      ]
+    }
+  ],
+  "links": {
+    "Portfolio": "https://ayushpatil-dev.netlify.app/",
+    "GitHub": "https://github.com/ayushadv16",
+    "LinkedIn": "https://www.linkedin.com/in/ayush-patil16/",
+    "Email": "mailto:ayush.patil0716@gmail.com"
+  }
+}
