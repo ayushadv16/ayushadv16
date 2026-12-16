@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img width="49%" alt="Sample data Commits 746 PRs 48 Issues 26 Stars 113 Repos 32" src="./profile/cards/stats-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img width="49%" alt="Sample data Languages by bytes Python 38%, TypeScript 25%, JavaScript 18%, HTML 9%, CSS 6%, Shell 4%" src="./profile/cards/languages-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img width="49%" alt=" Commits 49 PRs 1 Issues 0 Stars 0 Repos 24" src="./profile/cards/stats-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img width="49%" alt=" Languages by bytes TypeScript 55%, HTML 25%, JavaScript 9%, Python 8%, CSS 3%" src="./profile/cards/languages-light.svg"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img width="100%" alt="Sample data 1094 contributions, current 6 days, longest 27 days" src="./profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img width="100%" alt=" 67 contributions, current 1 days, longest 2 days" src="./profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
