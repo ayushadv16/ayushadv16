@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img width="49%" alt=" Commits 51 PRs 1 Issues 0 Stars 0 Repos 25" src="./profile/cards/stats-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img width="49%" alt=" Commits 50 PRs 1 Issues 0 Stars 0 Repos 25" src="./profile/cards/stats-light.svg"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img width="49%" alt=" Languages by bytes TypeScript 55%, HTML 24%, Python 9%, JavaScript 9%, CSS 3%" src="./profile/cards/languages-light.svg"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img width="100%" alt=" 76 contributions, current 0 days, longest 2 days" src="./profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img width="100%" alt=" 75 contributions, current 0 days, longest 2 days" src="./profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
